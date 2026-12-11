@@ -1,0 +1,68 @@
+name: release
+
+on:
+  push:
+    tags:
+      - 'td-v*'
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Resolve version
+        shell: pwsh
+        run: |
+          $tag = "${{ github.ref_name }}"
+          $version = $tag -replace '^td-v', ''
+          if ($version -notmatch '^\d+(\.\d+)+$') { throw "invalid tag: $tag" }
+          "version=$version" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8
+
+      - uses: actions/checkout@v4
+        with:
+          repository: Simiely/taskbar-drawer
+          ref: v${{ env.version }}
+          path: source
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Build package
+        run: pwsh -NoProfile -File source/tools/release.ps1
+
+      - name: Build manifest
+        run: python source/tools/update-manifest.py --version ${{ env.version }} --zip "source/dist/TaskbarDrawer-${{ env.version }}-win-x64.zip" --out release
+
+      - name: Publish release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $version = $env:VERSION
+          $zip = Get-ChildItem source/dist -Filter "TaskbarDrawer-$version-win-x64.zip" | Select-Object -First 1
+          if (-not $zip) { throw "missing zip" }
+
+          gh release view "td-v$version" 2>$null
+          if ($LASTEXITCODE -eq 0) {
+            gh release upload "td-v$version" $zip.FullName release/latest.json release/SHA256SUMS.txt --clobber
+          } else {
+            gh release create "td-v$version" $zip.FullName release/latest.json release/SHA256SUMS.txt `
+              --target main `
+              --title "TaskbarDrawer v$version" `
+              --notes "在线更新发布资产：TaskbarDrawer v$version"
+          }
+
+          gh release view "taskbar-drawer-latest" 2>$null
+          if ($LASTEXITCODE -eq 0) {
+            gh release upload "taskbar-drawer-latest" release/latest.json --clobber
+          } else {
+            gh release create "taskbar-drawer-latest" release/latest.json `
+              --target main --prerelease `
+              --title "TaskbarDrawer · 最新清单" `
+              --notes "客户端检查更新读取的清单；预发布，避免影响仓库级 latest。"
+          }
