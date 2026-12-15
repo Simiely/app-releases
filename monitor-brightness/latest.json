@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "app": "monitor-brightness",
-  "version": "2.16.8",
-  "notes": "v2.16.8：倒计时恢复标题行重排——名称下拉收窄、秒数框收窄，保存提示改到数字右侧固定反馈位（平时「秒」，保存后「已保存✓」），文字不再被裁。",
-  "pub_date": "2026-12-15T16:15:00+08:00",
+  "version": "2.16.9",
+  "notes": "v2.16.9：模板卡标题行左侧 34px 空白归给模板下拉（宽度 91→125px，名称多露 1~2 个字），右侧数字/反馈/恢复按钮位置不变。",
+  "pub_date": "2026-12-15T16:35:00+08:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.16.8/MonitorBrightness-2.16.8-win-x64.zip",
-      "size": 14520953,
-      "sha256": "5278bf1a8eb75bcecb662ba33c29f43881e9d34fff5b47612946223c77cb17fa"
+      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.16.9/MonitorBrightness-2.16.9-win-x64.zip",
+      "size": 14521746,
+      "sha256": "d8a5dd9c6ec607fad65ee214d38a97047acd5c1faa1b55bd2a835a6d254d48c5"
     }
   }
 }
