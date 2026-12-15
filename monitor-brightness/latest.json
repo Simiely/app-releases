@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "app": "monitor-brightness",
-  "version": "2.16.6",
-  "notes": "v2.16.6：修复「倒计时恢复」秒数改了不保存（写死 3 秒）——秒数进入配置，打字/箭头/回车/失焦即时保存，重启保持。",
-  "pub_date": "2026-12-15T15:40:00+08:00",
+  "version": "2.16.7",
+  "notes": "v2.16.7：保存「倒计时恢复」秒数后，标题行左侧显示「已保存 N 秒 ✓」，1.5 秒自动消失；值没变时不闪提示。",
+  "pub_date": "2026-12-15T15:55:00+08:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.16.6/MonitorBrightness-2.16.6-win-x64.zip",
-      "size": 14519867,
-      "sha256": "54a4b27570d9f8d7cd72c554783557925a3c05559171d582b7c1ced335943c73"
+      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.16.7/MonitorBrightness-2.16.7-win-x64.zip",
+      "size": 14521676,
+      "sha256": "49131b5be2b48550cfcbedf737c2761d14a7d0e400e1044bff3deaaee6a5d61e"
     }
   }
 }
