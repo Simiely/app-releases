@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "app": "monitor-brightness",
-  "version": "2.16.1",
-  "notes": "v2.16.1：更新确认框显示更新包大小；发版资产只含 exe 与 _internal。",
-  "pub_date": "2026-12-15T14:05:00+08:00",
+  "version": "2.16.2",
+  "notes": "v2.16.2：修复在线更新在替换阶段静默失败（PowerShell 启动参数），更新确认框显示更新包大小。",
+  "pub_date": "2026-12-15T14:25:00+08:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.16.1/MonitorBrightness-2.16.1-win-x64.zip",
-      "size": 14518919,
-      "sha256": "7df0b98baa022c3ad9647adc8c369327b17dc0dea2cf9959bdcf870831456619"
+      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.16.2/MonitorBrightness-2.16.2-win-x64.zip",
+      "size": 14519831,
+      "sha256": "027233bcd7b0a4b8588100d77f83834fc989479f9117792089702efdb87b29d3"
     }
   }
 }
