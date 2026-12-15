@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "app": "monitor-brightness",
-  "version": "2.16.0",
-  "notes": "v2.16.0：新增在线更新（设置 → 关于 → 检查更新）。有新版时下载校验后自动退出并原地替换，失败自动回滚到旧版。",
-  "pub_date": "2026-12-15T13:47:00+08:00",
+  "version": "2.16.1",
+  "notes": "v2.16.1：更新确认框显示更新包大小；发版资产只含 exe 与 _internal。",
+  "pub_date": "2026-12-15T14:05:00+08:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.16.0/MonitorBrightness-2.16.0-win-x64.zip",
-      "size": 14519391,
-      "sha256": "7828a2eb8684fb8a15aec3ad7e84f9987fe8c64fb73c8b4d05f1b7153d3121d2"
+      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.16.1/MonitorBrightness-2.16.1-win-x64.zip",
+      "size": 14518919,
+      "sha256": "7df0b98baa022c3ad9647adc8c369327b17dc0dea2cf9959bdcf870831456619"
     }
   }
 }
