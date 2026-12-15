@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "app": "monitor-brightness",
-  "version": "2.16.7",
-  "notes": "v2.16.7：保存「倒计时恢复」秒数后，标题行左侧显示「已保存 N 秒 ✓」，1.5 秒自动消失；值没变时不闪提示。",
-  "pub_date": "2026-12-15T15:55:00+08:00",
+  "version": "2.16.8",
+  "notes": "v2.16.8：倒计时恢复标题行重排——名称下拉收窄、秒数框收窄，保存提示改到数字右侧固定反馈位（平时「秒」，保存后「已保存✓」），文字不再被裁。",
+  "pub_date": "2026-12-15T16:15:00+08:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.16.7/MonitorBrightness-2.16.7-win-x64.zip",
-      "size": 14521676,
-      "sha256": "49131b5be2b48550cfcbedf737c2761d14a7d0e400e1044bff3deaaee6a5d61e"
+      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.16.8/MonitorBrightness-2.16.8-win-x64.zip",
+      "size": 14520953,
+      "sha256": "5278bf1a8eb75bcecb662ba33c29f43881e9d34fff5b47612946223c77cb17fa"
     }
   }
 }
