@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "app": "monitor-brightness",
-  "version": "2.16.5",
-  "notes": "v2.16.5：「检查更新」入口挪到主界面右上角，与「说明」并排；升级确认/下载/替换/回滚流程不变。",
-  "pub_date": "2026-12-15T15:10:00+08:00",
+  "version": "2.16.6",
+  "notes": "v2.16.6：修复「倒计时恢复」秒数改了不保存（写死 3 秒）——秒数进入配置，打字/箭头/回车/失焦即时保存，重启保持。",
+  "pub_date": "2026-12-15T15:40:00+08:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.16.5/MonitorBrightness-2.16.5-win-x64.zip",
-      "size": 14519015,
-      "sha256": "23e50e7c1cb5ad8ebbd17fa92777881ee5e5b3618d452e488b07eaecd453349e"
+      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.16.6/MonitorBrightness-2.16.6-win-x64.zip",
+      "size": 14519867,
+      "sha256": "54a4b27570d9f8d7cd72c554783557925a3c05559171d582b7c1ced335943c73"
     }
   }
 }
