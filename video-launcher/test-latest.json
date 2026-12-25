@@ -1,0 +1,34 @@
+{
+  "schema": 2,
+  "app": "video-launcher",
+  "channel": "stable",
+  "version": "1.13.1",
+  "min_version": "1.13.0",
+  "rollout": 100,
+  "revoked": [],
+  "notes": "在线更新端到端演练版本（与 v1.13.0 功能一致，仅版本号递增，仅用于验证在线升级链路）。",
+  "released_at": "2026-12-25",
+  "pub_date": "2026-12-25T09:43:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "variant": "onefile-zip",
+      "url": "https://github.com/Simiely/video-upscale-deploy/releases/download/v1.17.1-test/ComfyUI-Launcher-v1.13.1.zip",
+      "size": 13201645,
+      "sha256": "b25ac31682424a3b725199234a98e98af3048982b2be673d4e45b9088938e7ce",
+      "signature": "",
+      "mirrors": [
+        "https://ghproxy.net/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.17.1-test/ComfyUI-Launcher-v1.13.1.zip",
+        "https://ghfast.top/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.17.1-test/ComfyUI-Launcher-v1.13.1.zip",
+        "https://gh-proxy.com/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.17.1-test/ComfyUI-Launcher-v1.13.1.zip"
+      ]
+    }
+  },
+  "assets": [
+    {
+      "name": "ComfyUI-Launcher-v1.13.1.zip",
+      "size": 13201645,
+      "sha256": "b25ac31682424a3b725199234a98e98af3048982b2be673d4e45b9088938e7ce",
+      "url": "https://github.com/Simiely/video-upscale-deploy/releases/download/v1.17.1-test/ComfyUI-Launcher-v1.13.1.zip"
+    }
+  ]
+}
