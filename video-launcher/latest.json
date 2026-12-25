@@ -2,33 +2,33 @@
   "schema": 2,
   "app": "video-launcher",
   "channel": "stable",
-  "version": "1.13.1",
+  "version": "1.14.0",
   "min_version": "1.13.1",
   "rollout": 100,
   "revoked": [],
-  "notes": "修复在线更新替换后新版本启动即退并回滚的问题。 修复 - 在线更新.apply() 拉起替换脚本前剥离 PyInstaller 单文件内部环境变量（_PYI、_MEIPASS）。旧启动器是 frozen 子进程，原样继承这些变量时，替换脚本 Start-Process 的新 exe 会误判为旧包解包子进程并立即以 ExitCode=-1 退出，触发回滚 - 新增单测 test_apply_strips_pyinstaller_env_for_new_exe 守卫该行为 验证 - 隔离目录端到端演练：v1.13.0（未含本修复）→ v1.13.1 首次实测复现「1.5s 内退出并回滚」；修复后重新发版 v1.13.1，再以 v1.13.2 演练包实测检查 → 下载校验 → 退出替换 → 重启 v1.13.2 成功",
+  "notes": "主页面新增「输出目录」直达条：路径 + 一键打开按钮。 界面 - 主页面在「工作流 / 环境」卡与「运行日志」之间新增输出目录条：显示当前 output_dir，右侧「打开输出目录」按钮调用系统资源管理器直接打开 - 设置弹窗里的「打开输出目录」复用同一逻辑；设置里修改 output_dir 后主页面路径同步更新 - 目录不存在或打不开时弹窗提示并写入运行日志；窗口最小 820×620 下按钮与日志区不被裁切 - 日志区最小高度 220 → 180，为新增输出目录条留出空间（默认 900×700 下日志仍完整显示） 验证 - 单测 199 个、pylint --enable=E 10.00/10、check_text 通过；UI 冒烟新增输出目录按钮存在/路径一致/按钮宽度/可调用打开/不越底边 5 项检查全部通过 - 临时目录构建新 exe 并隔离启动验证窗口正常（v1.13.1 未含本功能）",
   "released_at": "2026-12-25",
-  "pub_date": "2026-12-25T09:51:53Z",
+  "pub_date": "2026-12-25T10:14:05Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/video-upscale-deploy/releases/download/v1.17.1/ComfyUI-Launcher-v1.13.1.zip",
-      "size": 13202318,
-      "sha256": "8f78f32f65c825010987fa92099a1bcdbf4b838137920ac38960e2ad4e044acf",
+      "url": "https://github.com/Simiely/video-upscale-deploy/releases/download/v1.18.0/ComfyUI-Launcher-v1.14.0.zip",
+      "size": 13203638,
+      "sha256": "24db0877afba66c911d7d98687ff688d22a0d84228f7265bd19c7f3215db6932",
       "signature": "",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.17.1/ComfyUI-Launcher-v1.13.1.zip",
-        "https://ghfast.top/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.17.1/ComfyUI-Launcher-v1.13.1.zip",
-        "https://gh-proxy.com/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.17.1/ComfyUI-Launcher-v1.13.1.zip"
+        "https://ghproxy.net/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.18.0/ComfyUI-Launcher-v1.14.0.zip",
+        "https://ghfast.top/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.18.0/ComfyUI-Launcher-v1.14.0.zip",
+        "https://gh-proxy.com/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.18.0/ComfyUI-Launcher-v1.14.0.zip"
       ]
     }
   },
   "assets": [
     {
-      "name": "ComfyUI-Launcher-v1.13.1.zip",
-      "size": 13202318,
-      "sha256": "8f78f32f65c825010987fa92099a1bcdbf4b838137920ac38960e2ad4e044acf",
-      "url": "https://github.com/Simiely/video-upscale-deploy/releases/download/v1.17.1/ComfyUI-Launcher-v1.13.1.zip"
+      "name": "ComfyUI-Launcher-v1.14.0.zip",
+      "size": 13203638,
+      "sha256": "24db0877afba66c911d7d98687ff688d22a0d84228f7265bd19c7f3215db6932",
+      "url": "https://github.com/Simiely/video-upscale-deploy/releases/download/v1.18.0/ComfyUI-Launcher-v1.14.0.zip"
     }
   ]
 }
