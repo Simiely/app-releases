@@ -2,33 +2,33 @@
   "schema": 2,
   "app": "video-launcher",
   "channel": "stable",
-  "version": "1.15.0",
+  "version": "1.16.0",
   "min_version": "1.13.1",
   "rollout": 100,
   "revoked": [],
-  "notes": "新增 Wan 2.2 本地视频生成部署与工作流支持。 新增 - 部署清单.py：新增 wan_common / wan5b / wan14b 三组共 8 项权重（UMT5-XXL、5B DiT、Wan 2.2 / 2.1 VAE、A14B T2V/I2V GGUF × 4、4 步 LoRA × 4），部署清单 22 项 / 7 组 → 30 项 / 10 组 - 部署资源.py：MODEL_FOLDERS 增加 Wan2.2，Wan2.2- / Wan22- 文件自动归入 workflow-library/Wan2.2/ - 06-Wan2.2/安装Wan2.2.ps1：安装 ComfyUI-GGUF（锁定 commit）并做节点加载自检；配套 4 份 Wan 2.2 UI 工作流 验证 - 单测 199 个、check_text / check_ps 通过 - 5B T2V/I2V 与默认 1280×704 / 121 帧出片通过；A14B 权重尚未下完，工作流完成节点/连线校验",
+  "notes": "新增显存档位（12G / 16G）与 LTX-2.5 视频生成接入。 新增 - 运行时/显存.py：normalize_profile / detect_vram_gb / resolve_profile / profile_matches_gpu / workflow_profile_dest 等纯函数；nvidia-smi 探测失败回退 12g - 架构收敛（P0）：规则拆分到 领域/档位.py（纯函数，不依赖 IO / 运行时 / UI），探测拆分到 运行时/显存探测.py（纯解析 parse_vram_mb_text + 子进程 detect_vram_gb），运行时/显存.py 保留旧 import 面；启动时显存探测改为 JobRunner 后台执行，_init_vram_state() 不再同步等待 nvidia-smi，探测回调回主线程后再处理自动切档 / 跨机器弹窗，探测期间用户手动点档不被覆盖 - 顶栏「显存档 12G / 16G」直切：写回 启动器配置.json 的 vram_profile 与 vram_profile_hw，触发工作流按档位同步；配置来自另一台…",
   "released_at": "2026-12-27",
-  "pub_date": "2026-12-27T00:54:54Z",
+  "pub_date": "2026-12-27T03:20:38Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/video-upscale-deploy/releases/download/v1.19.0/ComfyUI-Launcher-v1.15.0.zip",
-      "size": 13205204,
-      "sha256": "1400ac4190d4bd6d77091468b818837fc8a3f7308b413719e2261e9062717826",
+      "url": "https://github.com/Simiely/video-upscale-deploy/releases/download/v1.20.0/ComfyUI-Launcher-v1.16.0.zip",
+      "size": 13220922,
+      "sha256": "8030f3ebcd226b4c37b876b0056642b3b74e47b25e510c6a49028b408f58a3ce",
       "signature": "",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.19.0/ComfyUI-Launcher-v1.15.0.zip",
-        "https://ghfast.top/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.19.0/ComfyUI-Launcher-v1.15.0.zip",
-        "https://gh-proxy.com/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.19.0/ComfyUI-Launcher-v1.15.0.zip"
+        "https://ghproxy.net/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.20.0/ComfyUI-Launcher-v1.16.0.zip",
+        "https://ghfast.top/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.20.0/ComfyUI-Launcher-v1.16.0.zip",
+        "https://gh-proxy.com/https://github.com/Simiely/video-upscale-deploy/releases/download/v1.20.0/ComfyUI-Launcher-v1.16.0.zip"
       ]
     }
   },
   "assets": [
     {
-      "name": "ComfyUI-Launcher-v1.15.0.zip",
-      "size": 13205204,
-      "sha256": "1400ac4190d4bd6d77091468b818837fc8a3f7308b413719e2261e9062717826",
-      "url": "https://github.com/Simiely/video-upscale-deploy/releases/download/v1.19.0/ComfyUI-Launcher-v1.15.0.zip"
+      "name": "ComfyUI-Launcher-v1.16.0.zip",
+      "size": 13220922,
+      "sha256": "8030f3ebcd226b4c37b876b0056642b3b74e47b25e510c6a49028b408f58a3ce",
+      "url": "https://github.com/Simiely/video-upscale-deploy/releases/download/v1.20.0/ComfyUI-Launcher-v1.16.0.zip"
     }
   ]
 }
