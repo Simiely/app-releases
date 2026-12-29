@@ -2,33 +2,33 @@
   "schema": 2,
   "app": "software-manager",
   "channel": "stable",
-  "version": "0.1.5",
+  "version": "0.1.8",
   "min_version": "0.1.3",
   "rollout": 100,
   "revoked": [],
-  "notes": "统一深色自建弹窗：替换系统原生浅色 MessageBox 与版本号输入弹窗，所有确认/提示与主界面深色风格一致；沿用既有全部 P1/P2 重构与回滚修复。",
-  "released_at": "2026-12-28",
-  "pub_date": "2026-12-28T08:07:23Z",
+  "notes": "软件管理器 v0.1.8：启动两步显示不锁界面；修复场景走查 10 项问题（取消清排队/GBK 控制台/设置持久化/下载取消/重复自检/绑定改走后台任务等）；支持 dufs 新版无版本号 DufsGui.exe 智能检索并自动修复被改名的绑定台账入口。",
+  "released_at": "2026-12-29",
+  "pub_date": "2026-12-29T01:30:56Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onedir",
-      "url": "https://github.com/Simiely/app-releases/releases/download/sm-v0.1.5/SoftwareManager-0.1.5-win-x64.zip",
-      "size": 14450329,
-      "sha256": "d5e92c7e5d5e7870cbd453afb0203bc03c9de624b7d093b6fe0eff66c4716b99",
+      "url": "https://github.com/Simiely/app-releases/releases/download/sm-v0.1.8/SoftwareManager-0.1.8-win-x64.zip",
+      "size": 14458450,
+      "sha256": "d795109e95c118e1d00dda2b6013c5ea55eaa4edb06e7fa7e33af8a808597df3",
       "signature": "",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/Simiely/app-releases/releases/download/sm-v0.1.5/SoftwareManager-0.1.5-win-x64.zip",
-        "https://ghfast.top/https://github.com/Simiely/app-releases/releases/download/sm-v0.1.5/SoftwareManager-0.1.5-win-x64.zip",
-        "https://gh-proxy.com/https://github.com/Simiely/app-releases/releases/download/sm-v0.1.5/SoftwareManager-0.1.5-win-x64.zip"
+        "https://ghproxy.net/https://github.com/Simiely/app-releases/releases/download/sm-v0.1.8/SoftwareManager-0.1.8-win-x64.zip",
+        "https://ghfast.top/https://github.com/Simiely/app-releases/releases/download/sm-v0.1.8/SoftwareManager-0.1.8-win-x64.zip",
+        "https://gh-proxy.com/https://github.com/Simiely/app-releases/releases/download/sm-v0.1.8/SoftwareManager-0.1.8-win-x64.zip"
       ]
     }
   },
   "assets": [
     {
-      "name": "SoftwareManager-0.1.5-win-x64.zip",
-      "size": 14450329,
-      "sha256": "d5e92c7e5d5e7870cbd453afb0203bc03c9de624b7d093b6fe0eff66c4716b99",
-      "url": "https://github.com/Simiely/app-releases/releases/download/sm-v0.1.5/SoftwareManager-0.1.5-win-x64.zip"
+      "name": "SoftwareManager-0.1.8-win-x64.zip",
+      "size": 14458450,
+      "sha256": "d795109e95c118e1d00dda2b6013c5ea55eaa4edb06e7fa7e33af8a808597df3",
+      "url": "https://github.com/Simiely/app-releases/releases/download/sm-v0.1.8/SoftwareManager-0.1.8-win-x64.zip"
     }
   ]
 }
