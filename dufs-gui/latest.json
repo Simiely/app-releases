@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "app": "dufs-gui",
-  "version": "1.8.15",
+  "version": "1.8.17",
   "notes": "onedir 安装包（exe + _internal 必须一起替换）；版本变更见 CHANGELOG.md。",
-  "pub_date": "2026-12-23T09:03:58+00:00",
+  "pub_date": "2026-12-29T01:10:03+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Simiely/dufs-gui/releases/download/v1.8.15/DufsGui-1.8.15-win-x64.zip",
-      "size": 14937568,
-      "sha256": "9cef8ef279e4e6c1be6c983cdf85340e0532fc10e6b24f422a541743a7cc7fe6"
+      "url": "https://github.com/Simiely/dufs-gui/releases/download/v1.8.17/DufsGui-1.8.17-win-x64.zip",
+      "size": 14168970,
+      "sha256": "854c4c437b51ef994067abd9e67187649bbd93a1c7f0699181850c183fc434a0"
     }
   }
 }
