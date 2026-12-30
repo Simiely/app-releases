@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "app": "monitor-brightness",
-  "version": "2.16.9",
-  "notes": "v2.16.9：模板卡标题行左侧 34px 空白归给模板下拉（宽度 91→125px，名称多露 1~2 个字），右侧数字/反馈/恢复按钮位置不变。",
-  "pub_date": "2026-12-15T16:35:00+08:00",
+  "version": "2.17.0",
+  "notes": "Rust 原生单 exe 版（默认分发）：支持应用内在线更新、8s 静默检查与 --check-update；取消小字加粗解决发虚、修复舞台选中描边；兼容旧 Python onedir 2.16.x 在线升级。",
+  "pub_date": "2026-12-30T17:05:00+08:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.16.9/MonitorBrightness-2.16.9-win-x64.zip",
-      "size": 14521746,
-      "sha256": "d8a5dd9c6ec607fad65ee214d38a97047acd5c1faa1b55bd2a835a6d254d48c5"
+      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.0/MonitorBrightness-2.17.0-win-x64.zip",
+      "size": 492049,
+      "sha256": "7c5306532fb9afa18162305bc083cce081eae191fbae49d0d623604903da5da1"
     }
   }
 }
