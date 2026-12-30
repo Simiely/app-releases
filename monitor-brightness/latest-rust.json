@@ -7,8 +7,8 @@
   "platforms": {
     "windows-x86_64": {
       "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.2/MonitorBrightness-2.17.2-win-x64.zip",
-      "size": 0,
-      "sha256": ""
+      "size": 489393,
+      "sha256": "e1f788a4cddf8d77d52584ef797471d156fd401c7cb176229b8be3a8ca911ae6"
     }
   }
 }
