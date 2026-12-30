@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "app": "quicklaunch",
-  "version": "0.3.2",
-  "notes": "## QuickLaunch v0.3.2\n\n### 新增\n- **开机自启（默认开启）**：登录 Windows 时自动在后台启动并常驻托盘，设置「基本设置 → 唤起与结果 → 开机自启」可关闭。\n\n### 修复与改进\n- 修复主界面与搜索框背景闪烁：主窗口与搜索 EDIT 改为各自离屏帧缓冲单次提交，去掉多层擦除与串联重绘。\n- 完善在线更新：请求代际隔离、精确下载进度、失败分阶段重试、替换/启动/握手失败统一回滚旧版。\n- 更新清单仅读取 `windows-x86_64` 平台并 fail-closed，拒绝错误平台资产。\n- 改进输入光标显示与闪烁、圆角边缘、文字渲染与常规字重观感。",
-  "pub_date": "2026-12-30T12:21:49Z",
+  "version": "0.3.3",
+  "notes": "## QuickLaunch v0.3.3\n\n### 界面打磨\n- 「关于与更新」：「手动下载」移到顶部版本卡片，与「检查更新」并排；更新状态卡片按是否有主操作自适应高度，去掉底部大片空白；移除该页无意义的「取消 / 保存设置」按钮。\n- 「基本设置」：去掉窗口玻璃模式卡片右下角无标签的色块/双圆装饰；附加扫描目录为空时显示居中引导，新增/删除目录后自动切换列表与空态。\n- 「网址书签」：书签为空时显示居中引导，新增/删除后自动切换；右侧编辑卡片与左侧列表卡片底边对齐。",
+  "pub_date": "2026-12-30T12:45:36Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.2/QuickLaunch-0.3.2-win-x64.zip",
-      "size": 1197034,
-      "sha256": "10ab9ca0e950d00810214d669ff57f4c0400eb4905f48b35783e204791bedcf3"
+      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.3/QuickLaunch-0.3.3-win-x64.zip",
+      "size": 1197354,
+      "sha256": "f310fa31b60db02c603af781dbc575cb550489d86f77e3a00284f86881dc307f"
     }
   }
 }
