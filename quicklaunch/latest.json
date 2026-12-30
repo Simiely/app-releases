@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "app": "quicklaunch",
-  "version": "0.3.3",
-  "notes": "## QuickLaunch v0.3.3\n\n### 界面打磨\n- 「关于与更新」：「手动下载」移到顶部版本卡片，与「检查更新」并排；更新状态卡片按是否有主操作自适应高度，去掉底部大片空白；移除该页无意义的「取消 / 保存设置」按钮。\n- 「基本设置」：去掉窗口玻璃模式卡片右下角无标签的色块/双圆装饰；附加扫描目录为空时显示居中引导，新增/删除目录后自动切换列表与空态。\n- 「网址书签」：书签为空时显示居中引导，新增/删除后自动切换；右侧编辑卡片与左侧列表卡片底边对齐。",
-  "pub_date": "2026-12-30T12:45:36Z",
+  "version": "0.3.4",
+  "notes": "## QuickLaunch v0.3.4\n\n### 修复\n- **附加扫描目录导致启动/保存卡住**：快捷方式扫描改为有界遍历——最多递归 3 层，全局最多检查 20,000 个条目、收录 2,000 条结果；跳过隐藏/系统条目、重解析点，以及 `node_modules`、`.git`、`target`、`venv`、`.venv`、`__pycache__`、`site-packages` 等依赖/构建目录。\n- 启动与设置保存共用同一扫描逻辑；设置页说明同步更新。\n\n### 实测\n- 以 `Documents` 作为附加目录（107,530 个文件、363 个 `.exe`）：主窗口出现时间 5,192ms → 113ms（热缓存），收录快捷方式 358 条 → 1 条，state.json 265,885 字节 → 1,635 字节。",
+  "pub_date": "2026-12-30T13:09:22Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.3/QuickLaunch-0.3.3-win-x64.zip",
-      "size": 1197354,
-      "sha256": "f310fa31b60db02c603af781dbc575cb550489d86f77e3a00284f86881dc307f"
+      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.4/QuickLaunch-0.3.4-win-x64.zip",
+      "size": 1198909,
+      "sha256": "6ab488c1f56e8d961ff1b720744b45da05e339514298511292c979101dc20d77"
     }
   }
 }
