@@ -1,0 +1,15 @@
+{
+  "schema": 2,
+  "app": "quicklaunch",
+  "version": "0.3.1",
+  "notes": "在线更新端到端验证版（仅版本号递增）",
+  "pub_date": "2026-12-30T10:20:16Z",
+  "platforms": {
+    "windows-x86_64": {
+      "variant": "onefile-zip",
+      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.1/QuickLaunch-0.3.1-win-x64.zip",
+      "size": 1192575,
+      "sha256": "fbb15ef8d78752b3a6957b70d6ba48eb3c550cb75e0ccc900fcb81aea61376fb"
+    }
+  }
+}
