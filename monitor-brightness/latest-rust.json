@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "app": "monitor-brightness",
-  "version": "2.17.1",
-  "notes": "修正倒计时语义：切换场景前按设定秒数倒计时（可取消），到期执行；亮度/熄屏不再自动回滚。文案：还原场景→应用场景、存入场景→保存配置。",
-  "pub_date": "2026-12-30T17:12:00+08:00",
+  "version": "2.17.2",
+  "notes": "调整当前场景浮层去掉异常假投影，改为普通无阴影弹窗。",
+  "pub_date": "2026-12-30T17:20:00+08:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.1/MonitorBrightness-2.17.1-win-x64.zip",
-      "size": 489491,
-      "sha256": "2eec1a2c362a4be95f12475ec61451254859abc91fe324e938d27dcffabf428b"
+      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.2/MonitorBrightness-2.17.2-win-x64.zip",
+      "size": 0,
+      "sha256": ""
     }
   }
 }
