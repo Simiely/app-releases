@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "app": "quicklaunch",
-  "version": "0.3.1",
-  "notes": "在线更新端到端验证版（仅版本号递增）",
-  "pub_date": "2026-12-30T10:20:16Z",
+  "version": "0.3.2",
+  "notes": "## QuickLaunch v0.3.2\n\n### 新增\n- **开机自启（默认开启）**：登录 Windows 时自动在后台启动并常驻托盘，设置「基本设置 → 唤起与结果 → 开机自启」可关闭。\n\n### 修复与改进\n- 修复主界面与搜索框背景闪烁：主窗口与搜索 EDIT 改为各自离屏帧缓冲单次提交，去掉多层擦除与串联重绘。\n- 完善在线更新：请求代际隔离、精确下载进度、失败分阶段重试、替换/启动/握手失败统一回滚旧版。\n- 更新清单仅读取 `windows-x86_64` 平台并 fail-closed，拒绝错误平台资产。\n- 改进输入光标显示与闪烁、圆角边缘、文字渲染与常规字重观感。",
+  "pub_date": "2026-12-30T12:21:49Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.1/QuickLaunch-0.3.1-win-x64.zip",
-      "size": 1192575,
-      "sha256": "fbb15ef8d78752b3a6957b70d6ba48eb3c550cb75e0ccc900fcb81aea61376fb"
+      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.2/QuickLaunch-0.3.2-win-x64.zip",
+      "size": 1197034,
+      "sha256": "10ab9ca0e950d00810214d669ff57f4c0400eb4905f48b35783e204791bedcf3"
     }
   }
 }
