@@ -1,14 +1,14 @@
 {
-  "schema": 2,
-  "app": "monitor-brightness",
-  "version": "2.17.3",
-  "notes": "调整当前场景改为系统独立弹窗，使用 Windows 原生窗口阴影；名称、每屏状态、切换场景倒计时与保存配置不变。",
-  "pub_date": "2026-12-30T17:28:00+08:00",
-  "platforms": {
-    "windows-x86_64": {
-      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.3/MonitorBrightness-2.17.3-win-x64.zip",
-      "size": 489239,
-      "sha256": "a3daa18dc9711e694f922f3c0f9af1cc920ab5af87d681dc9b88142aa1c6ed20"
-    }
-  }
+    "schema":  2,
+    "app":  "monitor-brightness",
+    "version":  "2.17.4",
+    "notes":  "走查根因收口：统一系统计划时间、协调模态窗与异步操作、计划修改失败回滚、显示器按稳定标识命名，并清理重复标题与无效开关。",
+    "pub_date":  "2026-12-30T18:13:05+08:00",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "url":  "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.4/MonitorBrightness-2.17.4-win-x64.zip",
+                                             "size":  492119,
+                                             "sha256":  "01d70f1b6579e670b390e97b7e41f922faed2e92498f81e7a991fb1880874609"
+                                         }
+                  }
 }
