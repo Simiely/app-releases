@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "app": "quicklaunch",
-  "version": "0.3.5",
-  "notes": "## QuickLaunch v0.3.5\n\n### 优化\n- **favicon 按站点缓存与失败冷却**：同一域名的多个网址共用一个图标缓存，只下载一次；同一域名同时只允许一个后台任务；失败站点本次运行内不再自动重试，保存设置或重绘列表也不会再反复启动 curl。\n- **内置网址默认图标**：没有 favicon 或拉取失败时显示内嵌地球图标，不再显示空白文件图标。\n- **启动无变化时跳过状态写入**：扫描对账无变化时不再重写 state.json、递增 revision 或发 reload 信号；保存设置时的重复状态读取合并为 2 次。\n\n### 验证\n- 541 个网址的隔离状态连续启动：首次对账后第二、三次启动 state.json mtime 与 revision 均不变。\n- 本地 HTTP 测试：同域名 3 个网址只请求 1 次 /favicon.ico；失败域名的 2 个网址只请求 1 次，保存设置后不重复请求；失败条目显示内置地球图标。",
-  "pub_date": "2026-12-30T13:28:11Z",
+  "version": "0.3.6",
+  "notes": "QuickLaunch v0.3.6\n\n### 优化\n- `state.json` 去冗余（schema v2）：网址只在 `catalog` 中保存一份，`urls` 改为运行态派生视图，不再单独落盘；默认/空注解字段与空关键词不再写出。旧版 v1 状态首次启动对账时自动一次性迁移写回 v2，网址名称、标签、备注、分组、置顶、隐藏、排序及顺序完整保留。\n- 设置保存预读取由 2 次合并为 1 次（整个保存流程 3 次全量读取降为 2 次）。\n- 本地管理网页 `/api/data` 网址关联改为哈希表；图标存在性改为单次枚举 `icons` 目录索引，兼容并正确返回 host 级 favicon 缓存图标。\n\n### 实测\n- 541 个网址样例状态 330,890 → 144,449 字节（-56%）。\n- release：状态解析约 0.31ms、序列化约 0.13ms、541 条检索约 0.65ms/次。\n- v2 二次启动无变化不写盘、revision 不变。",
+  "pub_date": "2026-12-30T14:05:28Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.5/QuickLaunch-0.3.5-win-x64.zip",
-      "size": 1208565,
-      "sha256": "79b01a0e05d17614f037cdea3a20f901e80a0d0c791252cfb99e54c7a7054c49"
+      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.6/QuickLaunch-0.3.6-win-x64.zip",
+      "size": 1221355,
+      "sha256": "aac717fa014046d93839a5aae2deba744d031d1e714ea5985d3afbac3325a198"
     }
   }
 }
