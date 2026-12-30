@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "app": "monitor-brightness",
-  "version": "2.17.2",
-  "notes": "调整当前场景浮层去掉异常假投影，改为普通无阴影弹窗。",
-  "pub_date": "2026-12-30T17:20:00+08:00",
+  "version": "2.17.3",
+  "notes": "调整当前场景改为系统独立弹窗，使用 Windows 原生窗口阴影；名称、每屏状态、切换场景倒计时与保存配置不变。",
+  "pub_date": "2026-12-30T17:28:00+08:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.2/MonitorBrightness-2.17.2-win-x64.zip",
-      "size": 489393,
-      "sha256": "e1f788a4cddf8d77d52584ef797471d156fd401c7cb176229b8be3a8ca911ae6"
+      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.3/MonitorBrightness-2.17.3-win-x64.zip",
+      "size": 489239,
+      "sha256": "a3daa18dc9711e694f922f3c0f9af1cc920ab5af87d681dc9b88142aa1c6ed20"
     }
   }
 }
