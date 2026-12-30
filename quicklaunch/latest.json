@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "app": "quicklaunch",
-  "version": "0.3.4",
-  "notes": "## QuickLaunch v0.3.4\n\n### 修复\n- **附加扫描目录导致启动/保存卡住**：快捷方式扫描改为有界遍历——最多递归 3 层，全局最多检查 20,000 个条目、收录 2,000 条结果；跳过隐藏/系统条目、重解析点，以及 `node_modules`、`.git`、`target`、`venv`、`.venv`、`__pycache__`、`site-packages` 等依赖/构建目录。\n- 启动与设置保存共用同一扫描逻辑；设置页说明同步更新。\n\n### 实测\n- 以 `Documents` 作为附加目录（107,530 个文件、363 个 `.exe`）：主窗口出现时间 5,192ms → 113ms（热缓存），收录快捷方式 358 条 → 1 条，state.json 265,885 字节 → 1,635 字节。",
-  "pub_date": "2026-12-30T13:09:22Z",
+  "version": "0.3.5",
+  "notes": "## QuickLaunch v0.3.5\n\n### 优化\n- **favicon 按站点缓存与失败冷却**：同一域名的多个网址共用一个图标缓存，只下载一次；同一域名同时只允许一个后台任务；失败站点本次运行内不再自动重试，保存设置或重绘列表也不会再反复启动 curl。\n- **内置网址默认图标**：没有 favicon 或拉取失败时显示内嵌地球图标，不再显示空白文件图标。\n- **启动无变化时跳过状态写入**：扫描对账无变化时不再重写 state.json、递增 revision 或发 reload 信号；保存设置时的重复状态读取合并为 2 次。\n\n### 验证\n- 541 个网址的隔离状态连续启动：首次对账后第二、三次启动 state.json mtime 与 revision 均不变。\n- 本地 HTTP 测试：同域名 3 个网址只请求 1 次 /favicon.ico；失败域名的 2 个网址只请求 1 次，保存设置后不重复请求；失败条目显示内置地球图标。",
+  "pub_date": "2026-12-30T13:28:11Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.4/QuickLaunch-0.3.4-win-x64.zip",
-      "size": 1198909,
-      "sha256": "6ab488c1f56e8d961ff1b720744b45da05e339514298511292c979101dc20d77"
+      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.5/QuickLaunch-0.3.5-win-x64.zip",
+      "size": 1208565,
+      "sha256": "79b01a0e05d17614f037cdea3a20f901e80a0d0c791252cfb99e54c7a7054c49"
     }
   }
 }
