@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "app": "monitor-brightness",
-  "version": "2.17.0",
-  "notes": "Rust 原生单 exe 版（默认分发）：支持应用内在线更新、8s 静默检查与 --check-update；取消小字加粗解决发虚、修复舞台选中描边；兼容旧 Python onedir 2.16.x 在线升级。",
-  "pub_date": "2026-12-30T17:05:00+08:00",
+  "version": "2.17.1",
+  "notes": "修正倒计时语义：切换场景前按设定秒数倒计时（可取消），到期执行；亮度/熄屏不再自动回滚。文案：还原场景→应用场景、存入场景→保存配置。",
+  "pub_date": "2026-12-30T17:12:00+08:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.0/MonitorBrightness-2.17.0-win-x64.zip",
-      "size": 492049,
-      "sha256": "7c5306532fb9afa18162305bc083cce081eae191fbae49d0d623604903da5da1"
+      "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.1/MonitorBrightness-2.17.1-win-x64.zip",
+      "size": 489491,
+      "sha256": "2eec1a2c362a4be95f12475ec61451254859abc91fe324e938d27dcffabf428b"
     }
   }
 }
