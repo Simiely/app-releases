@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "app": "quicklaunch",
-  "version": "0.3.15",
-  "notes": "检索结果图标改用 48px Shell 图标源并修复预览图标同步；打开按钮去掉 ↵ 字符。",
-  "pub_date": "2026-12-31T04:04:35Z",
+  "version": "0.3.16",
+  "notes": "主题色与不透明度拆分，点击主题色弹出 HSB 调色板；兼容旧版 #RRGGBBAA 配置",
+  "pub_date": "2026-12-31T04:24:39Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.15/QuickLaunch-0.3.15-win-x64.zip",
-      "size": 1263576,
-      "sha256": "c402ce6dd68df5fe1d3e01a29ce0cc1d454788a5a3829d235f482b229c1b10d1"
+      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.16/QuickLaunch-0.3.16-win-x64.zip",
+      "size": 1279106,
+      "sha256": "1f24937228d6b34fad73d60b7f8c69821ca651db1f8245631467e169d9251f57"
     }
   }
 }
