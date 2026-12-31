@@ -1,14 +1,14 @@
 {
     "schema": 2,
     "app": "monitor-brightness",
-    "version": "2.17.6",
-    "notes": "界面自绘形状改走 GDI+ 浮点抗锯齿（圆角/椭圆/开关/选中描边不再毛刺），并补齐高 DPI 适配（跨显示器 DPI 变化时客户区按逻辑尺寸重算）；文字仍为 GDI ClearType。",
-    "pub_date": "2026-12-31T12:58:17+08:00",
+    "version": "2.17.7",
+    "notes": "文字与图标改走 DirectWrite（与系统桌面标签同一渲染栈：微软雅黑 UI、ClearType），圆角/形状保持 GDI+ 抗锯齿；省略号截断与换行正常。",
+    "pub_date": "2026-12-31T14:57:28+08:00",
     "platforms": {
         "windows-x86_64": {
-            "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.6/MonitorBrightness-2.17.6-win-x64.zip",
-            "size": 497114,
-            "sha256": "17f1d3821ad0bd04047a07f0fa6254946951d99a04899068b9839eec1751ef72"
+            "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.7/MonitorBrightness-2.17.7-win-x64.zip",
+            "size": 503179,
+            "sha256": "2a2d6f5e7df57e8b1d0f9bf49be67c0a42aa5b7d003a638c17b7bdb715208179"
         }
     }
 }
