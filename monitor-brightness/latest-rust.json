@@ -1,14 +1,14 @@
 {
-    "schema":  2,
-    "app":  "monitor-brightness",
-    "version":  "2.17.4",
-    "notes":  "走查根因收口：统一系统计划时间、协调模态窗与异步操作、计划修改失败回滚、显示器按稳定标识命名，并清理重复标题与无效开关。",
-    "pub_date":  "2026-12-30T18:13:05+08:00",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "url":  "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.4/MonitorBrightness-2.17.4-win-x64.zip",
-                                             "size":  492119,
-                                             "sha256":  "01d70f1b6579e670b390e97b7e41f922faed2e92498f81e7a991fb1880874609"
-                                         }
-                  }
+    "schema": 2,
+    "app": "monitor-brightness",
+    "version": "2.17.5",
+    "notes": "架构收尾：规模守卫零例外（6 个超大文件拆目录、全部函数 ≤ 60 行）、清理 diag_log 配置键、合同收口与 Working Set 评估，行为不变。",
+    "pub_date": "2026-12-31T12:29:05+08:00",
+    "platforms": {
+        "windows-x86_64": {
+            "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.5/MonitorBrightness-2.17.5-win-x64.zip",
+            "size": 495882,
+            "sha256": "05c198a1112857656f0e7f1211e1013c63b5859859eae7e1776915b58e806542"
+        }
+    }
 }
