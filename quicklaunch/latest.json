@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "app": "quicklaunch",
-  "version": "0.3.14",
-  "notes": "圆角矩形四角与滚动条遮挡修复；设置页新增「已排除」管理与恢复；未输入关键词时内容区留白。",
-  "pub_date": "2026-12-31T02:58:42Z",
+  "version": "0.3.15",
+  "notes": "检索结果图标改用 48px Shell 图标源并修复预览图标同步；打开按钮去掉 ↵ 字符。",
+  "pub_date": "2026-12-31T04:04:35Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.14/QuickLaunch-0.3.14-win-x64.zip",
-      "size": 1263540,
-      "sha256": "facfa2a6048efaaf9a080e491f4d081a41e66bca1bbe66759b9c97c74a139110"
+      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.15/QuickLaunch-0.3.15-win-x64.zip",
+      "size": 1263576,
+      "sha256": "c402ce6dd68df5fe1d3e01a29ce0cc1d454788a5a3829d235f482b229c1b10d1"
     }
   }
 }
