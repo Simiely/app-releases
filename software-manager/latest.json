@@ -2,33 +2,33 @@
   "schema": 2,
   "app": "software-manager",
   "channel": "stable",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "min_version": "0.1.3",
   "rollout": 100,
   "revoked": [],
-  "notes": "配置同步：新增应用侧标准 v1（%LOCALAPPDATA%\\<app_id>\\config + config-sync.manifest.json），支持布局变化安全迁移与旧规则兼容",
+  "notes": "内置软件目录新增 QuickLaunch：识别配置同步标准 v1 清单，同步 settings.json 与 urls.json；同步管理器自身升级",
   "released_at": "2026-12-31",
-  "pub_date": "2026-12-31T05:31:53Z",
+  "pub_date": "2026-12-31T06:17:09Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onedir",
-      "url": "https://github.com/Simiely/app-releases/releases/download/sm-v0.1.10/SoftwareManager-0.1.10-win-x64.zip",
-      "size": 15887030,
-      "sha256": "8ca53f175e914b757f816beaa1b80df112c55f1ceeccbeb832dfbe727ceac1fb",
+      "url": "https://github.com/Simiely/app-releases/releases/download/sm-v0.1.11/SoftwareManager-0.1.11-win-x64.zip",
+      "size": 15887649,
+      "sha256": "c29e798c019cfb5006d415997d02661ed272a0f46fbc7712fe338bba48acd34a",
       "signature": "",
       "mirrors": [
-        "https://ghproxy.net/https://github.com/Simiely/app-releases/releases/download/sm-v0.1.10/SoftwareManager-0.1.10-win-x64.zip",
-        "https://ghfast.top/https://github.com/Simiely/app-releases/releases/download/sm-v0.1.10/SoftwareManager-0.1.10-win-x64.zip",
-        "https://gh-proxy.com/https://github.com/Simiely/app-releases/releases/download/sm-v0.1.10/SoftwareManager-0.1.10-win-x64.zip"
+        "https://ghproxy.net/https://github.com/Simiely/app-releases/releases/download/sm-v0.1.11/SoftwareManager-0.1.11-win-x64.zip",
+        "https://ghfast.top/https://github.com/Simiely/app-releases/releases/download/sm-v0.1.11/SoftwareManager-0.1.11-win-x64.zip",
+        "https://gh-proxy.com/https://github.com/Simiely/app-releases/releases/download/sm-v0.1.11/SoftwareManager-0.1.11-win-x64.zip"
       ]
     }
   },
   "assets": [
     {
-      "name": "SoftwareManager-0.1.10-win-x64.zip",
-      "size": 15887030,
-      "sha256": "8ca53f175e914b757f816beaa1b80df112c55f1ceeccbeb832dfbe727ceac1fb",
-      "url": "https://github.com/Simiely/app-releases/releases/download/sm-v0.1.10/SoftwareManager-0.1.10-win-x64.zip"
+      "name": "SoftwareManager-0.1.11-win-x64.zip",
+      "size": 15887649,
+      "sha256": "c29e798c019cfb5006d415997d02661ed272a0f46fbc7712fe338bba48acd34a",
+      "url": "https://github.com/Simiely/app-releases/releases/download/sm-v0.1.11/SoftwareManager-0.1.11-win-x64.zip"
     }
   ]
 }
