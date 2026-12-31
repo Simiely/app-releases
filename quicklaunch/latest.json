@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "app": "quicklaunch",
-  "version": "0.3.9",
-  "notes": "QuickLaunch v0.3.9\n\n管理网页性能优化：\n- 页面加载时预生成每条条目的检索串，搜索框输入加 60ms 防抖，连续输入只在停顿后重建一次列表；无头 Edge 实测 4 次输入同步阻塞总时长 31.5ms → 0.2ms，筛选结果与空态保持一致。\n- 页面切到后台或最小化时暂停每 5 秒的 /api/data 轮询，回到前台立即刷新一次并恢复轮询；实测隐藏 11.2 秒期间轮询次数 2 → 0。\n- 图标 img 增加异步解码，减少列表渲染阻塞。\n\n升级只替换 quicklaunch.exe，不触碰 state.json、icons/ 与配置。",
-  "pub_date": "2026-12-31T00:28:29Z",
+  "version": "0.3.10",
+  "notes": "## v0.3.10\n\n### 修复与改进\n\n- **桌面与开始菜单快捷方式去重**：同时存在于桌面和开始菜单的同一应用只保留一个入口（优先保留开始菜单项），覆盖参数不同（如 Adobe AE 的 `-m`）、MSI 广告式快捷方式别名不同（小丸工具箱）、主程序与启动器目标不同（Argus）等情况；「卸载 / Uninstall」等通用名称不误合并；跳过开始菜单 `Programs\\Startup` 启动项目录，避免后台启动项与主入口重复。历史重复条目会在启动扫描后自动清理。\n- **主启动器支持按网址地址检索**：除名称/标签/备注外，可直接输入域名或网址片段（如 `github.com`）检索对应网址条目，忽略大小写。\n\n### 升级\n\n- 设置 → 关于与更新 → 检查更新，下载并安装后自动重启生效。",
+  "pub_date": "2026-12-31T00:35:25Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.9/QuickLaunch-0.3.9-win-x64.zip",
-      "size": 1225909,
-      "sha256": "70908e5bac962b32834e19a90c9da3435b2cd1bfb92344da1b718b8c437b305a"
+      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.10/QuickLaunch-0.3.10-win-x64.zip",
+      "size": 1229900,
+      "sha256": "41ae0b52de4efd73a99e789f3578e53f713bbc4785dcaab789e8990690ccb21a"
     }
   }
 }
