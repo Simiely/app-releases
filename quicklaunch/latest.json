@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "app": "quicklaunch",
-  "version": "0.3.6",
-  "notes": "QuickLaunch v0.3.6\n\n### 优化\n- `state.json` 去冗余（schema v2）：网址只在 `catalog` 中保存一份，`urls` 改为运行态派生视图，不再单独落盘；默认/空注解字段与空关键词不再写出。旧版 v1 状态首次启动对账时自动一次性迁移写回 v2，网址名称、标签、备注、分组、置顶、隐藏、排序及顺序完整保留。\n- 设置保存预读取由 2 次合并为 1 次（整个保存流程 3 次全量读取降为 2 次）。\n- 本地管理网页 `/api/data` 网址关联改为哈希表；图标存在性改为单次枚举 `icons` 目录索引，兼容并正确返回 host 级 favicon 缓存图标。\n\n### 实测\n- 541 个网址样例状态 330,890 → 144,449 字节（-56%）。\n- release：状态解析约 0.31ms、序列化约 0.13ms、541 条检索约 0.65ms/次。\n- v2 二次启动无变化不写盘、revision 不变。",
-  "pub_date": "2026-12-30T14:05:28Z",
+  "version": "0.3.7",
+  "notes": "QuickLaunch v0.3.7\n\n优化\n- 管理网页图标请求不再重新读取 state.json 与重建条目表：/icon 直接读取缓存文件并支持 ETag 与 60 秒私有缓存。\n- /api/data 支持内容 ETag，内容未变返回 304（0 字节响应体）；网页端仅在数据确有变化时重建列表与图标节点，每 5 秒轮询不再反复重绘图标。\n- Catalog::upsert_facts 改为哈希索引批量对账，避免 O(n×m) 线性查找。\n- 设置保存仅在快捷方式扫描来源改变时重扫；配置、网址与快捷方式都无变化时跳过写盘、revision 自增与 reload.signal。\n\n实测（开发机隔离状态，541 个网址 + 541 个缓存图标）\n- 541 个图标请求串行总耗时约 1,102ms → 345ms（平均 2.04ms → 0.64ms，约 3.2 倍）。\n- 无头 Edge 打开管理网页观察 11.5 秒：旧版每轮 5 秒刷新新增 52 次图标请求、21,840 字节图标传输与 237,458 字节数据响应；新版新增 0 次图标请求、0 字节图标传输，数据轮询因 304 仅 600 字节。\n\n代价与说明\n- 新增的快捷方式将在下次启动或修改扫描来源后进入列表，不再因保存其它设置而顺带全量重扫。\n- 管理网页首次加载的数据 JSON 因包含图标缓存文件名略增约 16 KB。",
+  "pub_date": "2026-12-31T00:09:47Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.6/QuickLaunch-0.3.6-win-x64.zip",
-      "size": 1221355,
-      "sha256": "aac717fa014046d93839a5aae2deba744d031d1e714ea5985d3afbac3325a198"
+      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.7/QuickLaunch-0.3.7-win-x64.zip",
+      "size": 1225058,
+      "sha256": "0f0ea7a185c87b5a921649dd5be42df0d762a9865f9eb751c9388f6148f59856"
     }
   }
 }
