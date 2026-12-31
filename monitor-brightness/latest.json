@@ -1,14 +1,14 @@
 {
     "schema": 2,
     "app": "monitor-brightness",
-    "version": "2.17.5",
-    "notes": "架构收尾：规模守卫零例外（6 个超大文件拆目录、全部函数 ≤ 60 行）、清理 diag_log 配置键、合同收口与 Working Set 评估，行为不变。",
-    "pub_date": "2026-12-31T12:29:05+08:00",
+    "version": "2.17.6",
+    "notes": "界面自绘形状改走 GDI+ 浮点抗锯齿（圆角/椭圆/开关/选中描边不再毛刺），并补齐高 DPI 适配（跨显示器 DPI 变化时客户区按逻辑尺寸重算）；文字仍为 GDI ClearType。",
+    "pub_date": "2026-12-31T12:58:17+08:00",
     "platforms": {
         "windows-x86_64": {
-            "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.5/MonitorBrightness-2.17.5-win-x64.zip",
-            "size": 495882,
-            "sha256": "05c198a1112857656f0e7f1211e1013c63b5859859eae7e1776915b58e806542"
+            "url": "https://github.com/Simiely/MonitorBrightness/releases/download/v2.17.6/MonitorBrightness-2.17.6-win-x64.zip",
+            "size": 497114,
+            "sha256": "17f1d3821ad0bd04047a07f0fa6254946951d99a04899068b9839eec1751ef72"
         }
     }
 }
