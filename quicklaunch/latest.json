@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "app": "quicklaunch",
-  "version": "0.3.10",
-  "notes": "## v0.3.10\n\n### 修复与改进\n\n- **桌面与开始菜单快捷方式去重**：同时存在于桌面和开始菜单的同一应用只保留一个入口（优先保留开始菜单项），覆盖参数不同（如 Adobe AE 的 `-m`）、MSI 广告式快捷方式别名不同（小丸工具箱）、主程序与启动器目标不同（Argus）等情况；「卸载 / Uninstall」等通用名称不误合并；跳过开始菜单 `Programs\\Startup` 启动项目录，避免后台启动项与主入口重复。历史重复条目会在启动扫描后自动清理。\n- **主启动器支持按网址地址检索**：除名称/标签/备注外，可直接输入域名或网址片段（如 `github.com`）检索对应网址条目，忽略大小写。\n\n### 升级\n\n- 设置 → 关于与更新 → 检查更新，下载并安装后自动重启生效。",
-  "pub_date": "2026-12-31T00:35:25Z",
+  "version": "0.3.11",
+  "notes": "## v0.3.11\n\n### 优化\n\n- **静态检索索引预计算**：应用/网址条目的名称小写、拼音全拼/首字母、缩写词首结构、标签/备注/关键词与网址地址检索串在数据加载/变化后一次算好；输入时只做预计算字段比较，不再每按一个键就重算拼音和分配临时数组。\n- **稳定失效机制**：索引是不写入 `state.json` 的派生缓存；新增、删除、注解修改、网址对账、快捷方式扫描重排都会主动丢弃旧索引并按当前数据重建，启动时预热，避免缓存过期或不同步。\n- **实测（757 条合成夹具，release 构建）**：索引构建约 1.3ms，预热后单次查询平均约 84µs（含排序）；新旧评分逻辑逐项等价测试通过。",
+  "pub_date": "2026-12-31T00:47:12Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.10/QuickLaunch-0.3.10-win-x64.zip",
-      "size": 1229900,
-      "sha256": "41ae0b52de4efd73a99e789f3578e53f713bbc4785dcaab789e8990690ccb21a"
+      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.11/QuickLaunch-0.3.11-win-x64.zip",
+      "size": 1232752,
+      "sha256": "7b7c9e4c15bde2e70eccf847ab0c95fb8b983e5c517c1953e41e98a06e05be7d"
     }
   }
 }
