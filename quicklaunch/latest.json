@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "app": "quicklaunch",
-  "version": "0.3.17",
-  "notes": "适配软件管理器配置同步标准 v1：配置与网址存放到 %LOCALAPPDATA%\\quicklaunch\\config\\，支持从旧版自动迁移，新增 config-sync.manifest.json",
-  "pub_date": "2026-12-31T06:14:25Z",
+  "version": "0.3.18",
+  "notes": "弹出菜单文字改为原生 ClearType 渲染，解决托盘右键菜单等自绘菜单文字发虚；背景圆角仍使用超采样绘制，观感与系统桌面标签一致。",
+  "pub_date": "2026-12-31T06:40:50Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.17/QuickLaunch-0.3.17-win-x64.zip",
-      "size": 1304348,
-      "sha256": "99de5cb13d23c8b4d6743020291646621e27ff2b5cf8837813ba8e66419ed318"
+      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.18/QuickLaunch-0.3.18-win-x64.zip",
+      "size": 1304461,
+      "sha256": "aa411b636a43b3675243bbd2e05aa4613e1dc4ae25302d1ebc1f7106ca6b4ea1"
     }
   }
 }
