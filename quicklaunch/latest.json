@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "app": "quicklaunch",
-  "version": "0.3.13",
-  "notes": "界面统一超采样绘制与灰度抗锯齿，消除毛刺与彩边，高 DPI/缩放更清晰。",
-  "pub_date": "2026-12-31T01:59:51Z",
+  "version": "0.3.14",
+  "notes": "圆角矩形四角与滚动条遮挡修复；设置页新增「已排除」管理与恢复；未输入关键词时内容区留白。",
+  "pub_date": "2026-12-31T02:58:42Z",
   "platforms": {
     "windows-x86_64": {
       "variant": "onefile-zip",
-      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.13/QuickLaunch-0.3.13-win-x64.zip",
-      "size": 1259078,
-      "sha256": "2328639761bbd78882c46ced834ca84cf53d4f569f9f8dcb886e17c1736ab6da"
+      "url": "https://github.com/Simiely/quicklaunch/releases/download/v0.3.14/QuickLaunch-0.3.14-win-x64.zip",
+      "size": 1263540,
+      "sha256": "facfa2a6048efaaf9a080e491f4d081a41e66bca1bbe66759b9c97c74a139110"
     }
   }
 }
