@@ -1,0 +1,40 @@
+{
+  "schema": 2,
+  "app": "qingjian-custom",
+  "channel": "stable",
+  "version": "0.1.10",
+  "min_version": "0.1.10",
+  "rollout": 100,
+  "revoked": [],
+  "notes": "手动在线更新：关于页可检查并下载新版本；默认不自动检查、不后台安装，更新只替换程序与运行时资源，保留配置、词库与学习记录。",
+  "released_at": "2027-01-02",
+  "pub_date": "2027-01-02T08:08:33Z",
+  "platforms": {
+    "windows-x86_64": {
+      "variant": "portable-update",
+      "url": "https://github.com/Simiely/app-releases/releases/download/qj-v0.1.10/qingjian-custom-update-v0.1.10-win-x64.zip",
+      "size": 15998734,
+      "sha256": "6935c1a25cd2c8fb6a0812d6ebf159d2d65d935086f3568951b72cb9c17b3e2f",
+      "signature": "",
+      "mirrors": [
+        "https://ghproxy.net/https://github.com/Simiely/app-releases/releases/download/qj-v0.1.10/qingjian-custom-update-v0.1.10-win-x64.zip",
+        "https://ghfast.top/https://github.com/Simiely/app-releases/releases/download/qj-v0.1.10/qingjian-custom-update-v0.1.10-win-x64.zip",
+        "https://gh-proxy.com/https://github.com/Simiely/app-releases/releases/download/qj-v0.1.10/qingjian-custom-update-v0.1.10-win-x64.zip"
+      ]
+    }
+  },
+  "assets": [
+    {
+      "name": "qingjian-custom-update-v0.1.10-win-x64.zip",
+      "size": 15998734,
+      "sha256": "6935c1a25cd2c8fb6a0812d6ebf159d2d65d935086f3568951b72cb9c17b3e2f",
+      "url": "https://github.com/Simiely/app-releases/releases/download/qj-v0.1.10/qingjian-custom-update-v0.1.10-win-x64.zip"
+    },
+    {
+      "name": "qingjian-custom-v0.1.10-win-x64.zip",
+      "size": 98880371,
+      "sha256": "898e19cc6d4eb3a99cf56d1c8d8b004ba193c065a64a386b18fc00a9607b2447",
+      "url": "https://github.com/Simiely/app-releases/releases/download/qj-v0.1.10/qingjian-custom-v0.1.10-win-x64.zip"
+    }
+  ]
+}
